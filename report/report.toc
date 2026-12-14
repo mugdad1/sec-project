@@ -1,0 +1,8 @@
+\contentsline {section}{\numberline {I}Introduction}{1}{section.1}%
+\contentsline {section}{\numberline {II}Discussion and Analysis of Related Work}{1}{section.2}%
+\contentsline {subsection}{\numberline {\mbox {II-A}}Data and Training-Time Security}{1}{subsection.2.1}%
+\contentsline {subsection}{\numberline {\mbox {II-B}}Model and Weights Security}{2}{subsection.2.2}%
+\contentsline {subsection}{\numberline {\mbox {II-C}}Inference and Application Security}{2}{subsection.2.3}%
+\contentsline {subsection}{\numberline {\mbox {II-D}}Governance, Evaluation, and a Lifecycle Framework}{2}{subsection.2.4}%
+\contentsline {section}{\numberline {III}Conclusion}{3}{section.3}%
+\contentsline {section}{References}{3}{section*.2}%
